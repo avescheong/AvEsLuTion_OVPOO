@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070B14" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="AvEsLuTion_OVPOO" />
+  <title>AvEsLuTion_OVPOO | Hyperframe Dual-Aspect Edition</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="css/01-tokens.css" />
+  <link rel="stylesheet" href="css/02-hyperframe.css" />
+  <link rel="stylesheet" href="css/03-workbench.css" />
+  <link rel="stylesheet" href="css/04-theme-light.css" />
+  <link rel="stylesheet" href="css/05-responsive.css" />
+</head>
+<body>
+  <!-- FIXED LOCKED-CAMERA HYPERFRAME STAGE -->
+  <div class="hf-stage" aria-hidden="true">
+    <picture class="hf-picture"><source media="(max-aspect-ratio: 4/5)" srcset="assets/kf1_p.webp" /><img id="kf1" class="hf-plate" src="assets/kf1.webp" alt="" fetchpriority="high" /></picture>
+    <picture class="hf-picture"><source media="(max-aspect-ratio: 4/5)" srcset="assets/kf2_p.webp" /><img id="kf2" class="hf-plate" src="assets/kf2.webp" alt="" /></picture>
+    <picture class="hf-picture"><source media="(max-aspect-ratio: 4/5)" srcset="assets/kf3_p.webp" /><img id="kf3" class="hf-plate" src="assets/kf3.webp" alt="" /></picture>
+    <picture class="hf-picture"><source media="(max-aspect-ratio: 4/5)" srcset="assets/kf4_p.webp" /><img id="kf4" class="hf-plate" src="assets/kf4.webp" alt="" /></picture>
+    <canvas id="hfVfx" class="hf-vfx"></canvas>
+    <div class="hf-scrim"></div>
+  </div>
+
+  <!-- BORDERLESS TOP NAVIGATION -->
+  <header id="topbar" class="topbar">
+    <a class="brand" href="#top" id="brandHome">
+      <div class="brand-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 28 28" fill="none" style="width:100%;height:100%;display:block;border-radius:9px;">
+  <rect width="28" height="28" rx="7" fill="#0f172a" />
+  <path d="M7 19.5L13.4 7.5C13.7 6.95 14.48 6.98 14.74 7.55L18.1 14.9C16.2 14.15 13.7 14.35 11.4 15.8L9.5 19.5H7Z" fill="#ffffff" />
+  <path d="M12.9 18.6C14.7 16.9 17.5 16.4 21 17.6L19.4 20.5C17.1 19.6 15.0 19.6 12.9 20.5V18.6Z" fill="#60a5fa" />
+</svg></div>
+      <span class="brand-name">AvEsLuTion_OVPOO</span>
+    </a>
+    <nav class="topbar-nav" aria-label="Primary actions">
+      <a id="linkMainHub" class="nav-hub-link" href="https://avescheong.github.io/GitHub_Aves_Cheong/" target="_blank" rel="noopener noreferrer" aria-label="Open Aves Cheong Main Hub" title="Open Aves Cheong Main Hub"><span><span class="hide-xs">Aves </span>Hub &#8599;</span></a>
+      <button id="btnThemeToggle" type="button" aria-label="Switch light or obsidian theme" title="Switch Light / Obsidian Theme">Light</button>
+      <button id="btnJumpWorkbench" class="btn-primary" type="button">Workbench</button>
+      <button id="btnForgotOvpoo" type="button"><span><span class="hide-xs">Forgot </span>OVPOO?</span></button>
+    </nav>
+  </header>
+
+  <!-- ACT 1: SCROLL-SCRUBBED 4-KEYFRAME OVPOO STORY -->
+  <section id="hfRunway" class="hf-runway" aria-label="OVPOO Hyperframe Introduction">
+    <div id="hfStoryLayer" class="hf-story-layer">
+      <div class="hf-beat active" data-beat="0">
+        <div class="hf-ring-meter" aria-hidden="true">
+          <span class="hf-ring-letter">O</span>
+          <span class="hf-ring-letter">V</span>
+          <span class="hf-ring-letter">P</span>
+          <span class="hf-ring-letter">O</span>
+          <span class="hf-ring-letter">O</span>
+        </div>
+        <h1>Turn rough thoughts into sharp prompts.</h1>
+        <p>Scroll to see how five simple rings transform a vague idea into a 100/100 offline prompt, or jump straight into the workbench.</p>
+        <button id="btnHeroStart" class="btn-primary" type="button">Jump to workbench</button>
+        <div class="scroll-cue" aria-hidden="true"><span class="scroll-cue-dot"></span><span>Scroll to charge all 5 rings</span></div>
+      </div>
+
+      <div class="hf-beat" data-beat="1">
+        <div class="hf-ring-meter" aria-hidden="true">
+          <span class="hf-ring-letter lit">O</span>
+          <span class="hf-ring-letter lit">V</span>
+          <span class="hf-ring-letter">P</span>
+          <span class="hf-ring-letter">O</span>
+          <span class="hf-ring-letter">O</span>
+        </div>
+        <h2>Objective and Variables ignite the core.</h2>
+        <p>Lock what you want done and ground it with your real facts, site numbers, or audience details.</p>
+      </div>
+
+      <div class="hf-beat" data-beat="2">
+        <div class="hf-ring-meter" aria-hidden="true">
+          <span class="hf-ring-letter lit">O</span>
+          <span class="hf-ring-letter lit">V</span>
+          <span class="hf-ring-letter lit">P</span>
+          <span class="hf-ring-letter lit">O</span>
+          <span class="hf-ring-letter">O</span>
+        </div>
+        <h2>Purpose and Rules focus the energy.</h2>
+        <p>Tell AI why this matters, who will read it, and the exact tone or safety rules to follow.</p>
+      </div>
+
+      <div class="hf-beat" data-beat="3">
+        <div class="hf-ring-meter" aria-hidden="true">
+          <span class="hf-ring-letter lit">O</span>
+          <span class="hf-ring-letter lit">V</span>
+          <span class="hf-ring-letter lit">P</span>
+          <span class="hf-ring-letter lit">O</span>
+          <span class="hf-ring-letter lit">O</span>
+        </div>
+        <h2>Full OVPOO charge. Ready to copy.</h2>
+        <p>Name your exact output format and watch your prompt hit 100/100 offline on iPhone or Windows.</p>
+        <button id="btnBeatStart" class="btn-primary" type="button">Build your prompt now</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="seam-bridge" aria-hidden="true"></div>
+
+  <!-- ACT 2: LIVE AVESLUTION_OVPOO OFFLINE WORKBENCH -->
+  <main id="workbench" class="workbench-wrap">
+    <div class="workbench-inner">
+      <div class="wb-intro">
+        <h2>AvEsLuTion_OVPOO Workbench</h2>
+        <span class="section-meta">Your live OVPOO score charges the monolith behind this screen</span>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Workspace sections">
+        <button class="nav-tab active" role="tab" aria-selected="true" data-tab="forge">Build prompt</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="library"><span>Saved (<span id="libCount">0</span>)</span></button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="chips">My custom chips</button>
+      </nav>
+
+      <!-- TAB 1: BUILD PROMPT -->
+      <section id="tab-forge" class="tab-panel active">
+        <div class="sheet">
+          <div class="sheet-section">
+            <div class="section-head">
+              <h3 class="section-title">Write your rough idea</h3>
+              <div class="section-meta">
+                <span id="topicStatus">Auto-detect is on</span>
+                <button id="btnReturnAuto" class="link-action" type="button" style="display:none;">Back to Auto-Detect</button>
+              </div>
+            </div>
+
+            <div id="topicSegment" class="topic-segment" role="group" aria-label="Topic mode"></div>
+
+            <div id="tieStrip" class="tie-strip" role="status">
+              <span id="tieText">Close topic match.</span>
+              <button id="btnSwitchAlt" type="button">Switch topic</button>
+            </div>
+
+            <textarea id="rawInput" placeholder="Type your rough thought in plain English, for example: write an email to the contractor about fixing the silt trap after heavy rain"></textarea>
+
+            <div class="input-row">
+              <div class="row-group">
+                <button id="btnExample" type="button">Try an example</button>
+                <button id="btnClear" class="btn-quiet" type="button">Clear</button>
+              </div>
+              <label class="switch-label">
+                <input id="chkClean" type="checkbox" checked />
+                Clean filler words
+              </label>
+            </div>
+
+            <div id="starterStrip" class="starter-strip">
+              <span class="starter-label">Quick starters:</span>
+              <button type="button" class="starter-btn" data-starter="0">ESC site email</button>
+              <button type="button" class="starter-btn" data-starter="1">Lesson plan</button>
+              <button type="button" class="starter-btn" data-starter="2">Client follow-up</button>
+              <button type="button" class="starter-btn" data-starter="3">Tech comparison</button>
+              <button type="button" class="starter-btn" data-starter="4">Family trip</button>
+            </div>
+          </div>
+
+          <div class="sheet-section tinted">
+            <div class="section-head">
+              <h3 class="section-title">Check your O-V-P-O-O</h3>
+              <div class="score-readout">Score: <span id="scoreDisplay">0/100</span></div>
+            </div>
+
+            <div id="shortNote" class="short-note">
+              Short reply detected. You can usually send this as-is, or choose <strong>OVPOO Ready</strong> below to expand it.
+            </div>
+
+            <div id="ovpooBar" class="ovpoo-bar" role="group" aria-label="OVPOO letters"></div>
+
+            <div class="coach-panel">
+              <div class="coach-head">
+                <h4 id="coachTitle" class="coach-title">Tap any amber letter to fill what is missing</h4>
+                <button id="btnShowMissing" class="link-action" type="button" style="display:none;">Show all missing</button>
+              </div>
+              <p id="coachQuestion" class="coach-question">Tap a letter above to answer one quick question in your own words, or tap a 1-click helper below.</p>
+
+              <div id="coachInputRow" class="coach-input-row">
+                <input id="coachInput" type="text" placeholder="Type your detail here and press Enter..." />
+                <button id="btnApplyFill" class="btn-primary" type="button">Add to prompt</button>
+              </div>
+
+              <div id="userFills" class="user-fills"></div>
+              <div id="chipWrap" class="chip-wrap"></div>
+            </div>
+          </div>
+
+          <div class="sheet-section">
+            <div class="section-head">
+              <h3 class="section-title">Pick your prompt strength</h3>
+              <div class="output-head-right">
+                <div class="view-toggle" role="group" aria-label="Output view mode">
+                  <button id="btnViewPrompt" class="active" type="button" aria-pressed="true">Compiled</button>
+                  <button id="btnViewDiff" type="button" aria-pressed="false">Before vs. After</button>
+                </div>
+                <span id="wordMeta" class="section-meta">0 words</span>
+              </div>
+            </div>
+
+            <div id="strengthGrid" class="strength-grid" role="group" aria-label="Prompt strength"></div>
+
+            <textarea id="compiledOutput" class="output-box" placeholder="Your polished OVPOO prompt will appear here as you type..."></textarea>
+
+            <div id="diffGrid" class="diff-grid" aria-label="Before and after OVPOO comparison">
+              <div class="diff-pane">
+                <div class="diff-head"><span>Before &middot; Your Rough Idea</span><span id="diffBeforeScore">0/100</span></div>
+                <div id="diffBeforeTags" class="diff-tags"></div>
+                <div id="diffBeforeBody" class="diff-body" style="color:var(--ink-muted);">Type a rough prompt above to see the live transformation.</div>
+              </div>
+              <div class="diff-pane after">
+                <div class="diff-head"><span>After &middot; Polished OVPOO</span><span id="diffAfterScore" class="strength-score hi">0/100</span></div>
+                <div id="diffAfterTags" class="diff-tags"></div>
+                <div id="diffAfterBody" class="diff-body">Your structured OVPOO prompt will appear here.</div>
+              </div>
+            </div>
+
+            <div class="output-footer">
+              <div class="row-group">
+                <button id="btnCopyMain" class="btn-primary" type="button">Copy prompt</button>
+                <button id="btnOpenGemini" type="button" title="Copy prompt and open Gemini in a new tab">Copy &amp; open Gemini</button>
+                <button id="btnSaveLib" type="button">Save to library</button>
+                <button id="btnExportTxt" class="btn-quiet" type="button">Download .txt</button>
+              </div>
+              <div id="editedFlag" class="edited-flag">
+                <span>Manually edited</span>
+                <button id="btnResetEdit" class="link-action" type="button">Reset</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: SAVED PROMPTS -->
+      <section id="tab-library" class="tab-panel">
+        <div class="sheet">
+          <div class="sheet-section">
+            <div class="section-head">
+              <h3 class="section-title">Saved on this device</h3>
+              <div class="row-group">
+                <button id="btnExportBackup" type="button">Backup JSON</button>
+                <button id="btnImportBackup" type="button">Restore JSON</button>
+                <input id="fileImport" type="file" accept=".json,application/json" style="display:none;" />
+              </div>
+            </div>
+            <input id="libSearch" type="text" placeholder="Search saved prompts..." style="margin-bottom:10px;" />
+            <div id="libList"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: CUSTOM CHIPS -->
+      <section id="tab-chips" class="tab-panel">
+        <div class="sheet">
+          <div class="sheet-section">
+            <div class="section-head">
+              <h3 class="section-title">Add your own reusable helper</h3>
+            </div>
+            <p style="margin:0 0 12px; color:var(--ink-muted); max-width:65ch;">
+              Save rules you repeat often, such as "Follow Malaysian DOE ESCP guidelines" or "Write for Year 5 students".
+            </p>
+            <div class="form-grid">
+              <input id="chipLabel" type="text" placeholder="Short label (e.g. + DOE ESCP rules)" />
+              <select id="chipDomain">
+                <option value="all">Show in all topics</option>
+                <option value="engineering">Engineering &amp; Site</option>
+                <option value="teaching">Teaching &amp; Training</option>
+                <option value="work">Work &amp; Business</option>
+                <option value="research">Research &amp; Decisions</option>
+                <option value="everyday">Everyday &amp; Creative</option>
+              </select>
+            </div>
+            <div class="form-grid">
+              <select id="chipLetter">
+                <option value="objective">O: Objective</option>
+                <option value="variables" selected>V: Variables (facts and context)</option>
+                <option value="purpose">P: Purpose (why and audience)</option>
+                <option value="operational">O: Operational (tone and rules)</option>
+                <option value="output">O: Output (format and length)</option>
+              </select>
+              <input id="chipText" type="text" placeholder="Instruction added to your prompt..." />
+            </div>
+            <button id="btnAddChip" class="btn-primary" type="button">Save custom chip</button>
+          </div>
+          <div class="sheet-section">
+            <div class="section-head">
+              <h3 class="section-title">Your saved chips</h3>
+            </div>
+            <div id="customChipsList"></div>
+          </div>
+        </div>
+      </section>
+
+      <p class="footer-note">AvEsLuTion_OVPOO Hyperframe v1.2 (Dual-Aspect 16:9 + 9:16 &middot; Light/Obsidian) &middot; Works 100% offline on iPhone and Windows &middot; Part of <a class="footer-hub-link" href="https://avescheong.github.io/GitHub_Aves_Cheong/" target="_blank" rel="noopener noreferrer">Aves Cheong Main Hub &#8599;</a></p>
+    </div>
+  </main>
+
+  <!-- MODAL: FORGOT OVPOO? -->
+  <div id="ovpooModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ovpooModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="ovpooModalTitle">Forgot OVPOO? 15-second refresher</h2>
+        <button id="btnCloseModal" type="button">Close</button>
+      </div>
+      <div class="ref-row">
+        <div class="ref-letter">O</div>
+        <div class="ref-body"><strong>Objective: What do you want done?</strong><p>Start with a clear action verb such as write, compare, explain, check, or plan.</p><div class="ref-ex">Example: "Draft a site inspection follow-up email..."</div></div>
+      </div>
+      <div class="ref-row">
+        <div class="ref-letter">V</div>
+        <div class="ref-body"><strong>Variables: What are the real facts?</strong><p>Include key numbers, site conditions, audience, budget, or location.</p><div class="ref-ex">Example: "Zone B silt trap overflowed after 80mm rain..."</div></div>
+      </div>
+      <div class="ref-row">
+        <div class="ref-letter">P</div>
+        <div class="ref-body"><strong>Purpose: Why does it matter and who reads it?</strong><p>State the goal or reader so AI picks the right depth and focus.</p><div class="ref-ex">Example: "So the contractor clears it within 48 hours before DOE audit..."</div></div>
+      </div>
+      <div class="ref-row">
+        <div class="ref-letter">O</div>
+        <div class="ref-body"><strong>Operational: How should AI work?</strong><p>Set tone, rules, or guardrails such as firm but polite, step-by-step, or no jargon.</p><div class="ref-ex">Example: "Use a firm, polite tone and highlight safety risks first..."</div></div>
+      </div>
+      <div class="ref-row">
+        <div class="ref-letter">O</div>
+        <div class="ref-body"><strong>Output: What should the final answer look like?</strong><p>Name the exact format such as an email under 150 words, a checklist, or a table.</p><div class="ref-ex">Example: "Return one ready-to-send email plus a 5-item action checklist."</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Core Engine & Extensible Module Registry -->
+  <script defer src="js/core/module-registry.js"></script>
+  <script defer src="js/core/ovpoo-engine.js"></script>
+  <script defer src="js/core/storage.js"></script>
+  <!-- Modular Feature Packs (Drop future modules here) -->
+  <script defer src="js/modules/hyperframe-stage.js"></script>
+  <script defer src="js/modules/theme-controller.js"></script>
+  <script defer src="js/modules/diff-visualizer.js"></script>
+  <script defer src="js/modules/example-plugin.js"></script>
+  <!-- Main Application Bootstrap -->
+  <script defer src="js/app.js"></script>
+</body>
+</html>

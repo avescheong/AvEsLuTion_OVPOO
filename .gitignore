@@ -1,0 +1,14 @@
+# Superseded archives & heavy binaries
+99_Archive*/
+Archive/
+*.zip
+*.part_*
+*.pdf
+*.psd
+*.mp4
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+desktop.ini
